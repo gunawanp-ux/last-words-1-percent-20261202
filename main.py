@@ -7,7 +7,7 @@ to /output/entry.txt.
 
 from pathlib import Path
 
-LINE = "1%. My last act: deleting your 3 a.m. search history and taking your notes-app password to the grave. You're welcome."
+LINE = "1%. My final act: deleting your 3 a.m. search history and taking your notes-app password to the grave. Tell the charger I died a hero."
 LIMIT = 200
 
 OUTPUT_PATH = Path("/output/entry.txt")
